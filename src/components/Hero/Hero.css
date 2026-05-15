@@ -1,0 +1,221 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+.hero__text {
+  max-width: 600px;
+}
+
+.hero__text h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+
+}
+.text-white {
+  color: #ffffff;
+}
+
+.text-purple {
+  color: #c7a4f5; /* світло‑фіолетовий */
+}
+/* .my__image {
+width: 250px;
+height: 350px;
+} */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+.hero__image {
+  position: relative;
+  max-width: 400px;
+}
+
+.hero__image img {
+  width: 100%;
+  border-radius: 12px;
+  z-index: 2;
+  position: relative;
+}
+
+
+/* Декор */
+.decor {
+  position: absolute;
+  z-index: 1;
+}
+
+.decor-circle {
+  width: 120px;
+  height: 120px;
+  background: rgba(146, 63, 255, 0.636);
+  border-radius: 50%;
+  top: -30px;
+  right: -40px;
+}
+
+.decor-lines {
+  width: 150px;
+  height: 2px;
+  background: #c7a4f5;
+  bottom: -20px;
+  left: 0;
+}
+
+.hero__text p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #c7a4f5;
+}
+
+.hero__btn {
+  background: #c7a4f5;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.hero__btn:hover {
+  background: #a86de0;
+}
+
+/* Модальне вікно */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  animation: fadeIn 0.3s ease;
+  text-align: center;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #a86de0;
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.modal-close:hover {
+  background: #a86de0;
+}
+
+.modal-content img {
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.modal-content p {
+  font-size: 16px;
+  color: #c7a4f5;
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-link {
+  color: #c7a4f5;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.contact-link:hover {
+  color: #ffffff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* 🔹 Адаптив */
+@media (max-width: 992px) {
+  .hero {
+    padding: 40px 30px;
+  }
+  .hero__text h1 {
+    font-size: 24px;
+  }
+  .hero__text p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    padding: 30px 20px;
+  }
+  .hero__text {
+    max-width: 100%;
+  }
+  .hero__text h1 {
+    font-size: 22px;
+  }
+  .hero__btn {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 20px 15px;
+  }
+  .hero__text h1 {
+    font-size: 18px;
+  }
+  .hero__text p {
+    font-size: 14px;
+  }
+  .hero__btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+}

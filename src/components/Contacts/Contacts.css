@@ -1,0 +1,83 @@
+.contacts {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 40px;
+  background: #0d0d0d;
+  color: #fff;
+  gap: 40px;
+}
+
+.contacts-content{
+display: flex;
+align-items: stretch;
+};
+
+.contacts-left {
+  flex: 1;
+}
+
+.contacts-left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #c7a4f5;
+}
+
+.contacts-left p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.contacts-right {
+  flex: 1;
+  border: 1px solid #444;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left; /* вирівнювання по лівій стороні */
+}
+
+.contacts-right h3 {
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.contacts-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contacts-right li {
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+.contacts-right a {
+  color: #c7a4f5;
+  text-decoration: none;
+}
+
+.contacts-right a:hover {
+  text-decoration: underline;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+.contacts-decor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+  position: relative;
+  max-width: 400px;
+}
+
+.contacts-decor img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 12px;
+  opacity: 0.9;
+}
+

@@ -1,0 +1,12 @@
+/* Глобальний контейнер */
+body {
+  margin: 0;
+   background: linear-gradient(to bottom, #c7a4f5, #1a1a40, #c7a4f5);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px; /* контент обмежений */
+  margin: 0 auto;    /* центрування */
+  padding: 0 0;   /* відступи */
+}

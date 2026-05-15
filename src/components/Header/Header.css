@@ -1,0 +1,104 @@
+/* Базові стилі */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d0d0d;
+  padding: 15px 40px;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  width: 100px;
+  height: 70px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #c7a4f5;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #ffffff;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: #c7a4f5;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lang-btn::after {
+  content: "▼";
+  font-size: 10px;
+}
+
+/* 🔹 Адаптив */
+@media (max-width: 992px) {
+  .menu {
+    gap: 18px;
+  }
+  .menu li a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 15px;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .menu li a {
+    font-size: 12px;
+  }
+
+  .lang-btn {
+    font-size: 12px;
+  }
+}
